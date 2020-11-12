@@ -1,6 +1,6 @@
 ### Sign Up for a session below!
 
-You will receive a Zoom calendar invite for your session (same meeting as our class). Ideally you would join at least 2 sessions (presenting at just 1 and listening at another) but only sign up for presenting. If none of the times work for you, please let me know I will add additional sessions and office hours as needed.
+You will receive a Zoom calendar invite for your session (same meeting as our class). Ideally you would join at least 2 sessions (presenting at just 1 and listening at another) but only sign up for presenting. (You are welcome to attend all of course!) If none of the times work for you, please let me know I will add additional sessions and office hours as needed.
 
 #### Thursday, Nov 19 9am - 10am
 1. name
