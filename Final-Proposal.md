@@ -17,7 +17,7 @@ You will receive a Zoom calendar invite for your session (same meeting as our cl
 
 #### Tuesday, Nov 24 9am - 10am
 1. name
-2. name
+2. Lynne Yun
 3. KJ Ha
 4. name
 
