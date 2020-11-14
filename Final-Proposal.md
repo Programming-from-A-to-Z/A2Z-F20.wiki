@@ -24,7 +24,7 @@ You will receive a Zoom calendar invite for your session (same meeting as our cl
 #### Tuesday, Nov 24 10:15 - 11:30am
 1. name
 2. name
-3. name
+3. Helen Zegarra
 4. name
 5. name
 
