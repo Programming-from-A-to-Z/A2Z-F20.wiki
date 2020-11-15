@@ -22,7 +22,7 @@ You will receive a Zoom calendar invite for your session (same meeting as our cl
 4. Martin Martin
 
 #### Tuesday, Nov 24 10:15 - 11:30am
-1. name
+1. Zeyao Li and Tianxu Zhou
 2. name
 3. Helen Zegarra
 4. Beste Saylar
