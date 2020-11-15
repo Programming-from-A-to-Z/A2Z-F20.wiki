@@ -16,7 +16,7 @@ You will receive a Zoom calendar invite for your session (same meeting as our cl
 5. name
 
 #### Tuesday, Nov 24 9am - 10am
-1. name
+1. Brandon Roots
 2. Lynne Yun
 3. KJ Ha
 4. Martin Martin
