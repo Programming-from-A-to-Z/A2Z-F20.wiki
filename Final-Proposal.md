@@ -25,7 +25,7 @@ You will receive a Zoom calendar invite for your session (same meeting as our cl
 1. name
 2. name
 3. Helen Zegarra
-4. name
+4. Beste Saylar
 5. name
 
 ## Proposal Feedback TLDR:
