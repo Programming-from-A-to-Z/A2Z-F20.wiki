@@ -21,7 +21,7 @@ You will receive a Zoom calendar invite for your session (same meeting as our cl
 3. Helen Zegarra
 4. Beste Saylar
 5. Julie Lizardo
-6. open
+6. Elizabeth & Simone 
 
 #### Tuesday, Nov 24 12pm - 1pm
 1. open
