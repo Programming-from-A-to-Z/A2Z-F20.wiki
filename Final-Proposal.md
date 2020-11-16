@@ -8,12 +8,11 @@ You will receive a Zoom calendar invite for your session (same meeting as our cl
 3. name
 4. name
 
-#### Thursday, Nov 19 12:30pm - 1:45pm
+#### Thursday, Nov 19 12:30pm - 1:30pm
 1. Tracey Shi
 2. name
 3. name
 4. name
-5. name
 
 #### Tuesday, Nov 24 9am - 10am
 1. Brandon Roots
