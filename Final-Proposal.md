@@ -26,7 +26,7 @@ You will receive a Zoom calendar invite for your session (same meeting as our cl
 2. Minyoung Bang
 3. Helen Zegarra
 4. Beste Saylar
-5. name
+5. Julie Lizardo
 
 ## Proposal Feedback TLDR:
 
