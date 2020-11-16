@@ -23,7 +23,7 @@ You will receive a Zoom calendar invite for your session (same meeting as our cl
 
 #### Tuesday, Nov 24 10:15 - 11:30am
 1. Zeyao Li and Tianxu Zhou
-2. name
+2. Minyoung Bang
 3. Helen Zegarra
 4. Beste Saylar
 5. name
