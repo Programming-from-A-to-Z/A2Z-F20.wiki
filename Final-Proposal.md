@@ -2,23 +2,18 @@
 
 You will receive a Zoom calendar invite for your session (same meeting as our class). Ideally you would join at least 2 sessions (presenting at just 1 and listening at another) but only sign up for presenting. (You are welcome to attend all of course!) If none of the times work for you, please let me know I will add additional sessions and office hours as needed.
 
-#### Thursday, Nov 19 9am - 10am
-1. name
-2. name
-3. name
-4. name
-
-#### Thursday, Nov 19 12:30pm - 1:30pm
-1. Tracey Shi
-2. name
-3. name
-4. name
+#### Monday, Nov 23, 1pm - 2pm
+1.
+2.
+3.
+4.
 
 #### Tuesday, Nov 24 9am - 10am
 1. Brandon Roots
 2. Lynne Yun
 3. KJ Ha
 4. Martin Martin
+5. open
 
 #### Tuesday, Nov 24 10:15 - 11:30am
 1. Zeyao Li and Tianxu Zhou
@@ -26,6 +21,13 @@ You will receive a Zoom calendar invite for your session (same meeting as our cl
 3. Helen Zegarra
 4. Beste Saylar
 5. Julie Lizardo
+6. open
+
+#### Tuesday, Nov 24 12pm - 1pm
+1. open
+2. open
+3. open
+4. open
 
 ## Proposal Feedback TLDR:
 
