@@ -9,7 +9,7 @@ You will receive a Zoom calendar invite for your session (same meeting as our cl
 4. name
 
 #### Thursday, Nov 19 12:30pm - 1:45pm
-1. name
+1. Tracey Shi
 2. name
 3. name
 4. name
