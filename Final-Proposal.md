@@ -3,10 +3,10 @@
 You will receive a Zoom calendar invite for your session (same meeting as our class). Ideally you would join at least 2 sessions (presenting at just 1 and listening at another) but only sign up for presenting. (You are welcome to attend all of course!) If none of the times work for you, please let me know I will add additional sessions and office hours as needed.
 
 #### Monday, Nov 23, 1pm - 2pm
-1.
-2.
-3.
-4.
+1. open
+2. open
+3. open
+4. open
 
 #### Tuesday, Nov 24 9am - 10am
 1. Brandon Roots
