@@ -13,7 +13,7 @@ You will receive a Zoom calendar invite for your session (same meeting as our cl
 2. Lynne Yun
 3. KJ Ha
 4. Martin Martin
-5. open
+5. Tracey Shi
 
 #### Tuesday, Nov 24 10:15 - 11:30am
 1. Zeyao Li and Tianxu Zhou
