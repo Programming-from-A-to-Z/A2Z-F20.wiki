@@ -25,7 +25,7 @@ You will receive a Zoom calendar invite for your session (same meeting as our cl
 6. Elizabeth & Simone 
 
 #### Tuesday, Nov 24 12pm - 1pm
-1. open
+1. Youming Zhang
 2. open
 3. open
 4. open
