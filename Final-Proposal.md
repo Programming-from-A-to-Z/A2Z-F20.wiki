@@ -1,34 +1,22 @@
-### Sign Up for a session below!
-
-You will receive a Zoom calendar invite for your session (same meeting as our class). Ideally you would join at least 2 sessions (presenting at just 1 and listening at another) but only sign up for presenting. (You are welcome to attend all of course!) If none of the times work for you, please let me know I will add additional sessions and office hours as needed.
-
-#### Monday, Nov 23, 1pm - 2pm
-1. open
-2. open
-3. open
-4. open
-
-#### Tuesday, Nov 24 9am - 10am
-1. Brandon Roots
-2. Lynne Yun
-3. KJ Ha
-4. Martin Martin
-5. Tracey Shi
-6. DonNan Dai
-
-#### Tuesday, Nov 24 10:15 - 11:30am
-1. Zeyao Li and Tianxu Zhou
-2. Minyoung Bang
-3. Helen Zegarra
-4. Beste Saylar
-5. Julie Lizardo
-6. Elizabeth & Simone 
-
-#### Tuesday, Nov 24 12pm - 1pm
-1. Youming Zhang
-2. open
-3. open
-4. open
+### Proposal Presentations: Tuesday, Nov 24
+* 09:00 -- introductions
+* 09:05 - Brandon Roots
+* 09:13 - Lynne Yun
+* 09:21 - KJ Ha
+* 09:29 - Martin Martin
+* 09:37 - Tracey Shi
+* 09:45 - DonNan Dai
+* 09:53 - Zeyao Li and Tianxu Zhou
+* 10:01 -- Minyoung Bang
+* 10:09 -- Helen Zegarra
+* 10:17 -- BREAK
+* 10:30 -- Beste Saylar
+* 10:38 -- Julie Lizardo
+* 10:46 -- Elizabeth & Simone 
+* 10:54 -- Youming Zhang
+* 11:02 -- Ahmad
+* 11:10 -- Jan
+* 11:18 -- Fanyi
 
 ## Proposal Feedback TLDR:
 
